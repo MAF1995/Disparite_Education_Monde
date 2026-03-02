@@ -1,0 +1,72 @@
+Code,Entity,year,event_type,title,summary,source_titles,links
+GLB,Monde,1960,law,Convention UNESCO contre la discrimination en education,Cadre international contre les discriminations scolaires,UNESCO Convention 1960,https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education
+GLB,Monde,1973,economic,Premier choc petrolier,Hausse des couts publics et tensions budgetaires sur les services sociaux,Oil crisis 1973,https://en.wikipedia.org/wiki/1973_oil_crisis
+GLB,Monde,1989,political,Chute du mur de Berlin,Reconfiguration geopolitique et reformes institutionnelles en Europe,Fall of the Berlin Wall,https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall
+GLB,Monde,1990,policy,Conference de Jomtien Education for All,Acceleration des objectifs d acces universel a l education,World Declaration on Education for All,https://en.wikipedia.org/wiki/World_Conference_on_Education_for_All
+GLB,Monde,1997,environmental,Protocole de Kyoto,Cadre climatique global avec effets indirects sur les politiques publiques,Kyoto Protocol,https://unfccc.int/kyoto_protocol
+GLB,Monde,2000,policy,Cadre de Dakar Education for All,Feuille de route internationale sur l education de base,UNESCO Dakar Framework,https://unesdoc.unesco.org/ark:/48223/pf0000121147
+GLB,Monde,2008,economic,Crise financiere mondiale,Contraction economique et pressions sur les depenses d education,Global Financial Crisis,https://www.britannica.com/event/financial-crisis-of-2007-2008
+GLB,Monde,2011,political,Vagues de contestation du Printemps arabe,Instabilite regionale avec perturbations scolaires dans plusieurs pays,Arab Spring,https://www.britannica.com/event/Arab-Spring
+GLB,Monde,2015,policy,Adoption ODD4 education 2030,Objectif global d education inclusive et equitable,UN SDG 4,https://sdgs.un.org/goals/goal4
+GLB,Monde,2016,environmental,Entree en vigueur Accord de Paris,Priorisation climat avec effets sur resilience des systemes educatifs,Paris Agreement,https://unfccc.int/process-and-meetings/the-paris-agreement
+GLB,Monde,2020,other,Fermetures massives d ecoles COVID 19,Interruption mondiale d apprentissage a grande echelle,UNESCO COVID school closures,https://www.unesco.org/en/covid-19/education-response
+GLB,Monde,2022,economic,Choc energie et alimentaire global,Pression inflationniste et arbitrages budgetaires sur l education,Food and energy crisis,https://www.worldbank.org/en/topic/food-security
+GLB,Monde,2024,environmental,Episodes climatiques extremes et scolarite,Perturbations d ecoles et pertes d apprentissage liees au climat,UNICEF climate and learning 2024,https://www.unicef.org/reports/learning-interrupted-global-snapshot-climate-related-school-disruptions-2024
+FRA,France,1881,law,Lois Jules Ferry 1881,Gratuite de l enseignement primaire,Jules Ferry laws,https://en.wikipedia.org/wiki/Jules_Ferry_laws
+FRA,France,1882,law,Loi Ferry 1882,Instruction primaire obligatoire et laique,Jules Ferry laws,https://www.britannica.com/topic/Jules-Ferry-laws
+FRA,France,1989,law,Loi d orientation Jospin,Reorganisation et objectifs de reussite du systeme scolaire,Education in France,https://en.wikipedia.org/wiki/Education_in_France
+USA,United States,1954,law,Brown v Board of Education,Fin juridique de la segregation scolaire,Brown v Board,https://en.wikipedia.org/wiki/Brown_v._Board_of_Education
+USA,United States,1965,law,Elementary and Secondary Education Act,Renforcement du financement federal pour l egalite scolaire,ESEA 1965,https://en.wikipedia.org/wiki/Elementary_and_Secondary_Education_Act
+USA,United States,2001,law,No Child Left Behind Act,Pilotage par accountability et evaluations standardisees,No Child Left Behind,https://en.wikipedia.org/wiki/No_Child_Left_Behind_Act
+USA,United States,2015,law,Every Student Succeeds Act,Reforme du cadre federal de pilotage scolaire,Every Student Succeeds Act,https://en.wikipedia.org/wiki/Every_Student_Succeeds_Act
+CHN,China,1966,political,Debut Revolution culturelle,Ruptures institutionnelles et perturbation du systeme educatif,Cultural Revolution,https://en.wikipedia.org/wiki/Cultural_Revolution
+CHN,China,1977,policy,Restauration du gaokao,Reprise des concours nationaux d acces a l universite,National College Entrance Examination,https://en.wikipedia.org/wiki/National_College_Entrance_Examination
+CHN,China,1986,law,Loi education obligatoire,Consolidation de la scolarisation obligatoire,Compulsory education in China,https://en.wikipedia.org/wiki/Compulsory_education_in_China
+IND,India,2001,policy,Sarva Shiksha Abhiyan,Programme national pour l universalisation du primaire,Sarva Shiksha Abhiyan,https://en.wikipedia.org/wiki/Sarva_Shiksha_Abhiyan
+IND,India,2009,law,Right to Education Act,Droit a une education gratuite et obligatoire pour les enfants,Right to Education Act,https://en.wikipedia.org/wiki/Right_of_Children_to_Free_and_Compulsory_Education_Act
+IND,India,2020,policy,National Education Policy 2020,Reforme globale des parcours et de la gouvernance educative,National Education Policy 2020,https://en.wikipedia.org/wiki/National_Education_Policy_2020
+AFG,Afghanistan,1979,war,Debut guerre sovieto afghane,Conflit prolonge avec forte perturbation scolaire,Soviet Afghan War,https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War
+AFG,Afghanistan,2001,political,Chute du regime taliban 2001,Reouverture progressive de dispositifs scolaires,War in Afghanistan 2001-2021,https://en.wikipedia.org/wiki/War_in_Afghanistan_(2001%E2%80%932021)
+AFG,Afghanistan,2021,law,Restrictions sur education des filles,Acces secondaire feminin fortement restreint,UNICEF Afghanistan girls education,https://www.unicef.org/press-releases/three-years-ban-afghanistan-girls-secondary-education-continues-harm-millions
+SYR,Syria,2011,war,Debut guerre civile syrienne,Destructions et deplacements affectent la continuite scolaire,Syrian civil war,https://en.wikipedia.org/wiki/Syrian_civil_war
+SYR,Syria,2013,policy,Initiative No Lost Generation,Coordination internationale pour maintenir apprentissage en crise,No Lost Generation initiative,https://www.unicef.org/syria/press-releases/no-lost-generation-initiative
+UKR,Ukraine,2014,war,Guerre du Donbas,Pression regionale sur ecoles et continuite educative,War in Donbas,https://en.wikipedia.org/wiki/War_in_Donbas
+UKR,Ukraine,2022,war,Invasion russe a grande echelle,Destruction d ecoles et deplacements massifs d eleves,UNICEF Ukraine education,https://www.unicef.org/ukraine/en/education
+RWA,Rwanda,1994,war,Genocide des Tutsi,Effondrement brutal de nombreux services publics dont l education,Rwandan genocide,https://en.wikipedia.org/wiki/Rwandan_genocide
+RWA,Rwanda,2008,policy,Passage progressif vers nine year basic education,Extension de la duree de scolarisation de base,Education in Rwanda,https://en.wikipedia.org/wiki/Education_in_Rwanda
+BDI,Burundi,1993,war,Debut guerre civile burundaise,Conflit de longue duree et perturbations scolaires,Burundian Civil War,https://en.wikipedia.org/wiki/Burundian_Civil_War
+BDI,Burundi,2015,political,Crise politique 2015,Instabilite institutionnelle et effets sur services educatifs,Burundian unrest 2015,https://en.wikipedia.org/wiki/Burundian_unrest_(2015%E2%80%9318)
+PAK,Pakistan,2005,environmental,Seisme du Cachemire,Destructions massives d infrastructures scolaires,2005 Kashmir earthquake,https://en.wikipedia.org/wiki/2005_Kashmir_earthquake
+PAK,Pakistan,2010,environmental,Inondations majeures 2010,Pertes d ecoles et interruption d apprentissage,2010 Pakistan floods,https://en.wikipedia.org/wiki/2010_Pakistan_floods
+PAK,Pakistan,2022,environmental,Inondations majeures 2022,Nouvelles destructions d ecoles et retards pedagogiques,UNICEF Pakistan floods and education,https://www.unicef.org/pakistan/press-releases/more-16-million-children-need-urgent-support-after-devastating-floods-pakistan
+NGA,Nigeria,2009,war,Insurrection Boko Haram,Insecurite persistante dans zones scolaires du nord est,Boko Haram insurgency,https://en.wikipedia.org/wiki/Boko_Haram_insurgency
+NGA,Nigeria,2014,war,Enlevement des lyceennes de Chibok,Choc international sur securite et education des filles,Chibok schoolgirls kidnapping,https://en.wikipedia.org/wiki/Chibok_schoolgirls_kidnapping
+MLI,Mali,2012,war,Conflit au nord du Mali,Fermetures d ecoles dans plusieurs zones du pays,Northern Mali conflict,https://en.wikipedia.org/wiki/Northern_Mali_conflict
+MLI,Mali,2020,political,Coup d Etat de 2020,Instabilite institutionnelle et effets sur politiques publiques,2020 Malian coup d etat,https://en.wikipedia.org/wiki/2020_Malian_coup_d%27%C3%A9tat
+DEU,Germany,1990,political,Reunification allemande,Harmonisation de deux systemes educatifs distincts,German reunification,https://en.wikipedia.org/wiki/German_reunification
+DEU,Germany,2001,policy,PISA shock en Allemagne,Debat national et reforms d evaluation scolaire,PISA shock,https://en.wikipedia.org/wiki/Programme_for_International_Student_Assessment
+ZAF,South Africa,1976,political,Soweto uprising,Mobilisation contre inegalites educatives sous apartheid,Soweto uprising,https://en.wikipedia.org/wiki/Soweto_uprising
+ZAF,South Africa,1994,law,Transition post apartheid,Refonte progressive des politiques d acces a l education,Education in South Africa,https://en.wikipedia.org/wiki/Education_in_South_Africa
+CHL,Chile,2006,policy,Penguin Revolution,Mouvement etudiant et pression pour reformes educatives,2006 Chilean student protests,https://en.wikipedia.org/wiki/2006_Chilean_student_protests
+CHL,Chile,2011,policy,Mouvement etudiant 2011,Nouveaux debats sur equite et financement universitaire,2011 Chilean protests,https://en.wikipedia.org/wiki/2011%E2%80%932013_Chilean_student_protests
+MEX,Mexico,2013,law,Reforme educative 2013,Reorganisation de l evaluation et de la gouvernance scolaire,Education in Mexico,https://en.wikipedia.org/wiki/Education_in_Mexico
+MEX,Mexico,2019,law,Reforme educative 2019,Ajustements institutionnels et nouvelle orientation pedagogique,Education reform in Mexico,https://www.oecd.org/education/school/education-policy-outlook-country-profile-mexico-2020.pdf
+JPN,Japan,1947,law,Fundamental Law of Education,Cadre legal de l education japonaise d apres guerre,Fundamental Law of Education,https://en.wikipedia.org/wiki/Fundamental_Law_of_Education
+JPN,Japan,2011,environmental,Seisme et tsunami de Tohoku,Destructions d ecoles et deplacements d eleves,2011 Tohoku earthquake and tsunami,https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami
+KOR,South Korea,1950,war,Guerre de Coree,Destruction initiale et reconstruction du systeme educatif,Korean War,https://en.wikipedia.org/wiki/Korean_War
+KOR,South Korea,1997,economic,Crise financiere asiatique,Contrainte economique avec effets sur menages et education,1997 Asian financial crisis,https://en.wikipedia.org/wiki/1997_Asian_financial_crisis
+ARG,Argentina,2001,economic,Crise economique argentine 2001,Choc social et budgetaire impactant l education,Argentine great depression,https://en.wikipedia.org/wiki/Argentine_great_depression
+ARG,Argentina,2006,law,National Education Law,Reforme structurelle du systeme educatif argentin,Education in Argentina,https://en.wikipedia.org/wiki/Education_in_Argentina
+BRA,Brazil,1988,law,Constitution 1988 droit a l education,Renforcement des obligations publiques en education,Constitution of Brazil,https://en.wikipedia.org/wiki/Constitution_of_Brazil
+BRA,Brazil,1996,law,LDB 1996,Cadre de bases et directives de l education nationale,Lei de Diretrizes e Bases,https://en.wikipedia.org/wiki/Lei_de_Diretrizes_e_Bases_da_Educa%C3%A7%C3%A3o
+BRA,Brazil,2016,economic,Plafond depenses publiques EC95,Debat sur effets budgetaires de long terme en education,Constitutional Amendment 95,https://en.wikipedia.org/wiki/Constitutional_Amendment_95
+TUR,Turkey,2016,political,Tentative de coup d Etat 2016,Reconfigurations institutionnelles et effets sur personnels scolaires,2016 Turkish coup d etat attempt,https://en.wikipedia.org/wiki/2016_Turkish_coup_d%27%C3%A9tat_attempt
+TUR,Turkey,2023,environmental,Seismes de Turquie Syrie 2023,Destruction d ecoles et retards d apprentissage,2023 Turkey Syria earthquakes,https://en.wikipedia.org/wiki/2023_Turkey%E2%80%93Syria_earthquakes
+HTI,Haiti,2010,environmental,Seisme en Haiti 2010,Destruction d ecoles et interruptions de long terme,2010 Haiti earthquake,https://en.wikipedia.org/wiki/2010_Haiti_earthquake
+NPL,Nepal,2015,environmental,Seisme du Nepal 2015,Dommages majeurs aux infrastructures scolaires,2015 Nepal earthquake,https://en.wikipedia.org/wiki/April_2015_Nepal_earthquake
+PHL,Philippines,2013,environmental,Typhon Haiyan,Fermetures prolonges d ecoles dans regions touchees,Typhoon Haiyan,https://en.wikipedia.org/wiki/Typhoon_Haiyan
+MOZ,Mozambique,2019,environmental,Cyclone Idai,Destructions et perturbations d apprentissage,Cyclone Idai,https://en.wikipedia.org/wiki/Cyclone_Idai
+LBN,Lebanon,2020,environmental,Explosion du port de Beyrouth,Dommages urbains et interruptions educatives,2020 Beirut explosion,https://en.wikipedia.org/wiki/2020_Beirut_explosion
+VEN,Venezuela,2014,economic,Crise economique venezuelienne,Exode et fragilisation de la continuite scolaire,Crisis in Venezuela,https://en.wikipedia.org/wiki/Crisis_in_Venezuela
+GRC,Greece,2010,economic,Crise de la dette grecque,Austerite et contraintes budgetaires publiques,Greek government debt crisis,https://en.wikipedia.org/wiki/Greek_government-debt_crisis
+AUS,Australia,2019,environmental,Black Summer bushfires,Perturbations locales de scolarite et air quality events,2019-20 Australian bushfire season,https://en.wikipedia.org/wiki/2019%E2%80%9320_Australian_bushfire_season

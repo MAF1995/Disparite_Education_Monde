@@ -1,0 +1,6 @@
+startDelaySeconds: 0
+hostPort: kafka-connect:9102
+lowercaseOutputName: true
+lowercaseOutputLabelNames: true
+rules:
+  - pattern: ".*"
